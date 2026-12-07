@@ -341,6 +341,7 @@ nav:
       - OpenAI: agents/models/openai.md
       - Ollama: agents/models/ollama.md
       - vLLM: agents/models/vllm.md
+      - Rapid-MLX: agents/models/rapid-mlx.md
       - LiteLLM: agents/models/litellm.md
       - LiteRT-LM: agents/models/litert-lm.md
 

@@ -31,6 +31,7 @@ ADK provides several mechanisms for model integration:
       *  [LiteLLM models](/agents/models/litellm/)
       *  [Ollama model hosting](/agents/models/ollama/)
       *  [vLLM model hosting](/agents/models/vllm/)
+      *  [Rapid-MLX model hosting](/agents/models/rapid-mlx/)
       *  [LiteRT-LM model hosting](/agents/models/litert-lm/)
 
 3. **[Model routing](/agents/models/routing/):** For dynamically selecting
